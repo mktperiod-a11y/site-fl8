@@ -29,7 +29,9 @@ const ranking = JSON.parse(fs.readFileSync(rankingFile, 'utf8'));
 
 const cadence = CADENCE[site.cadence] || CADENCE.daily;
 const byId = new Map(vendors.map((v) => [v.id, v]));
-const shown = ranking.list.filter((e) => byId.get(e.id)?.status === 'active');
+const shown = ranking.list
+  .filter((e) => byId.get(e.id)?.status === 'active')
+  .map((e, i) => ({ ...e, rank: i + 1 }));
 const top = shown.slice(0, PUBLIC_COUNT);
 const rest = shown.slice(PUBLIC_COUNT);
 const rankOf = new Map(top.map((e) => [e.id, e]));

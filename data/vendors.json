@@ -336,7 +336,7 @@
     {
       "id": "ggulfile",
       "name": "꿀파일",
-      "status": "active",
+      "status": "excluded",
       "url": "https://ggulfile.com/",
       "domains": [
         "ggulfile.com"
