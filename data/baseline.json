@@ -60,21 +60,8 @@
       }
     },
     {
-      "id": "ggulfile",
-      "rank": 5,
-      "prev": null,
-      "isNew": false,
-      "total": 74.02,
-      "stars": 4.6,
-      "items": {
-        "perks": 30.27,
-        "web_rank": 13.75,
-        "web_trend": 30
-      }
-    },
-    {
       "id": "filekuki",
-      "rank": 6,
+      "rank": 5,
       "prev": null,
       "isNew": false,
       "total": 73.39,
@@ -87,7 +74,7 @@
     },
     {
       "id": "filejo",
-      "rank": 7,
+      "rank": 6,
       "prev": null,
       "isNew": false,
       "total": 72.32,
@@ -100,7 +87,7 @@
     },
     {
       "id": "wedisk",
-      "rank": 8,
+      "rank": 7,
       "prev": null,
       "isNew": false,
       "total": 71.49,
@@ -113,7 +100,7 @@
     },
     {
       "id": "kdisk",
-      "rank": 9,
+      "rank": 8,
       "prev": null,
       "isNew": false,
       "total": 71.43,
@@ -126,7 +113,7 @@
     },
     {
       "id": "filenori",
-      "rank": 10,
+      "rank": 9,
       "prev": null,
       "isNew": false,
       "total": 70.7,
@@ -139,7 +126,7 @@
     },
     {
       "id": "geniefile",
-      "rank": 11,
+      "rank": 10,
       "prev": null,
       "isNew": false,
       "total": 66.38,
@@ -152,7 +139,7 @@
     },
     {
       "id": "todisk",
-      "rank": 12,
+      "rank": 11,
       "prev": null,
       "isNew": false,
       "total": 61.66,
@@ -165,7 +152,7 @@
     },
     {
       "id": "tple",
-      "rank": 13,
+      "rank": 12,
       "prev": null,
       "isNew": false,
       "total": 53.86,
@@ -178,7 +165,7 @@
     },
     {
       "id": "yesfile",
-      "rank": 14,
+      "rank": 13,
       "prev": null,
       "isNew": false,
       "total": 47.38,
@@ -191,7 +178,7 @@
     },
     {
       "id": "ssadafile",
-      "rank": 15,
+      "rank": 14,
       "prev": null,
       "isNew": false,
       "total": 45.77,
@@ -204,7 +191,7 @@
     },
     {
       "id": "filestar",
-      "rank": 16,
+      "rank": 15,
       "prev": null,
       "isNew": false,
       "total": 42.95,
@@ -217,7 +204,7 @@
     },
     {
       "id": "filebogo",
-      "rank": 17,
+      "rank": 16,
       "prev": null,
       "isNew": false,
       "total": 42,
@@ -230,7 +217,7 @@
     },
     {
       "id": "filemaru",
-      "rank": 18,
+      "rank": 17,
       "prev": null,
       "isNew": false,
       "total": 32.27,
@@ -243,7 +230,7 @@
     },
     {
       "id": "filecity",
-      "rank": 19,
+      "rank": 18,
       "prev": null,
       "isNew": false,
       "total": 17.95,
