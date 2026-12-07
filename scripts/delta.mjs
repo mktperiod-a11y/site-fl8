@@ -37,7 +37,6 @@ const rest = shown.slice(PUBLIC_COUNT);
 const rankOf = new Map(top.map((e) => [e.id, e]));
 const entryOf = new Map(shown.map((e) => [e.id, e]));
 const criteria = ranking.criteria.filter((k) => CRITERIA[k]);
-const webCriteria = criteria.filter((k) => k === 'web_rank' || k === 'web_trend');
 const snap = metrics.snapshots.at(-1) || { web: {}, app: {}, perks: {} };
 
 const [Y, M, D] = ranking.date.split('-').map(Number);
@@ -686,15 +685,6 @@ function buildGuide() {
         h('dd', `${cadence.word} 한 번`),
         h('dt', '최근 갱신'),
         h('dd', h('time', { datetime: ranking.date }, `${Y}년 ${dateKo}`)),
-        webCriteria.length ? h('dt', '데이터 출처') : null,
-        webCriteria.length
-          ? h(
-              'dd',
-              `${webCriteria.map((k) => CRITERIA[k].label).join('·')}: `,
-              'Cisco Umbrella, Majestic CC BY 3.0, Farsight, Chrome UX Report CC BY-SA 4.0,',
-              ' Cloudflare Radar CC BY-NC 4.0',
-            )
-          : null,
       ),
     ),
     h(
