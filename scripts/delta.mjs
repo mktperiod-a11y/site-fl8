@@ -691,9 +691,8 @@ function buildGuide() {
           ? h(
               'dd',
               `${webCriteria.map((k) => CRITERIA[k].label).join('·')}: `,
-              h('a', { class: 'va-src', href: 'https://tranco-list.eu/', rel: 'nofollow' }, 'Tranco 목록'),
-              ' (원천: Cisco Umbrella, Majestic CC BY 3.0, Farsight, Chrome UX Report CC BY-SA 4.0,',
-              ' Cloudflare Radar CC BY-NC 4.0)',
+              'Cisco Umbrella, Majestic CC BY 3.0, Farsight, Chrome UX Report CC BY-SA 4.0,',
+              ' Cloudflare Radar CC BY-NC 4.0',
             )
           : null,
       ),
