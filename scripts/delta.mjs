@@ -163,6 +163,7 @@ function footer(depth) {
       'div',
       { class: 'va-wrap va-foot__in' },
       h('p', { class: 'va-foot__brand' }, site.brand),
+      site.publisher ? h('p', `${site.brand}는 ${site.publisher}가 운영하는 웹하드 비교 서비스예요.`) : null,
       h(
         'p',
         { class: 'va-foot__links' },
@@ -174,7 +175,7 @@ function footer(depth) {
       ),
       h('p', `순위와 혜택은 참고용이에요. 서비스 이용 조건은 각 공식 사이트 안내를 따라요. ${cadence.word} 갱신해요.`),
       affiliate ? h('p', '일부 바로가기는 제휴 링크예요.') : null,
-      h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.brand}`),
+      h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}`),
     ),
   );
 }
@@ -351,7 +352,13 @@ function buildHome() {
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebSite', name: site.brand, url: pageUrl('', 0), inLanguage: 'ko' },
+      {
+        '@type': 'WebSite',
+        name: site.brand,
+        url: pageUrl('', 0),
+        inLanguage: 'ko',
+        ...(site.publisher ? { publisher: { '@type': 'Organization', name: site.publisher } } : {}),
+      },
       { '@type': 'WebPage', name: `웹하드 순위 ${ym}`, dateModified: ranking.date, url: pageUrl('', 0) },
       {
         '@type': 'ItemList',
