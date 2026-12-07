@@ -14,7 +14,7 @@
       "perks": [
         {
           "kind": "join",
-          "text": "가입 1,000B"
+          "text": "가입 쿠폰 10,000BP"
         },
         {
           "kind": "event",
@@ -46,7 +46,7 @@
       "perks": [
         {
           "kind": "join",
-          "text": "가입 1,000P"
+          "text": "가입 쿠폰 10,000BP"
         },
         {
           "kind": "event",
