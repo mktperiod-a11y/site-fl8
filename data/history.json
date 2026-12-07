@@ -125,18 +125,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 53.86,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 14.83
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.38,
           "items": {
             "perks": 18.61,
@@ -146,7 +136,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 15,
+          "rank": 14,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -156,7 +146,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.95,
           "items": {
             "perks": 25.18,
@@ -166,7 +156,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 42,
           "items": {
             "perks": 18.61,
@@ -176,7 +166,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.27,
           "items": {
             "perks": 4.5,
@@ -186,7 +176,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 17.95,
           "items": {
             "perks": 4.5,
@@ -321,18 +311,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 54.06,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 15.03
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.41,
           "items": {
             "perks": 18.61,
@@ -342,7 +322,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 15,
+          "rank": 14,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -352,7 +332,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 43.49,
           "items": {
             "perks": 25.18,
@@ -362,7 +342,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 42.14,
           "items": {
             "perks": 18.61,
@@ -372,7 +352,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.34,
           "items": {
             "perks": 4.5,
@@ -382,7 +362,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 18.13,
           "items": {
             "perks": 4.5,
@@ -517,18 +497,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 54.23,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 15.2
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.38,
           "items": {
             "perks": 18.61,
@@ -538,7 +508,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 15,
+          "rank": 14,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -548,7 +518,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 44.54,
           "items": {
             "perks": 25.18,
@@ -558,7 +528,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 42.53,
           "items": {
             "perks": 18.61,
@@ -568,7 +538,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.38,
           "items": {
             "perks": 4.5,
@@ -578,7 +548,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 18.82,
           "items": {
             "perks": 4.5,
@@ -713,18 +683,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 54.63,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 15.6
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.35,
           "items": {
             "perks": 18.61,
@@ -734,7 +694,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 46.17,
           "items": {
             "perks": 25.18,
@@ -744,7 +704,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -754,7 +714,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 42.93,
           "items": {
             "perks": 18.61,
@@ -764,7 +724,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.55,
           "items": {
             "perks": 4.5,
@@ -774,7 +734,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 19.92,
           "items": {
             "perks": 4.5,
@@ -909,18 +869,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 55.21,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 16.18
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.52,
           "items": {
             "perks": 18.61,
@@ -930,7 +880,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 47.46,
           "items": {
             "perks": 25.18,
@@ -940,7 +890,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -950,7 +900,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 43.39,
           "items": {
             "perks": 18.61,
@@ -960,7 +910,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.84,
           "items": {
             "perks": 4.5,
@@ -970,7 +920,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 20.58,
           "items": {
             "perks": 4.5,
@@ -1105,18 +1055,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 55.79,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 16.76
-          }
-        },
-        {
           "id": "filestar",
-          "rank": 14,
+          "rank": 13,
           "total": 48.38,
           "items": {
             "perks": 25.18,
@@ -1126,7 +1066,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 15,
+          "rank": 14,
           "total": 47.74,
           "items": {
             "perks": 18.61,
@@ -1136,7 +1076,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 45.77,
           "items": {
             "perks": 30.27,
@@ -1146,7 +1086,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 44.16,
           "items": {
             "perks": 18.61,
@@ -1156,7 +1096,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 33.21,
           "items": {
             "perks": 4.5,
@@ -1166,7 +1106,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 21.4,
           "items": {
             "perks": 4.5,
@@ -1301,18 +1241,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 56.21,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 17.18
-          }
-        },
-        {
           "id": "filestar",
-          "rank": 14,
+          "rank": 13,
           "total": 48.98,
           "items": {
             "perks": 25.18,
@@ -1322,7 +1252,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 15,
+          "rank": 14,
           "total": 48.76,
           "items": {
             "perks": 18.61,
@@ -1332,7 +1262,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 45.15,
           "items": {
             "perks": 30.27,
@@ -1342,7 +1272,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 17,
+          "rank": 16,
           "total": 44.82,
           "items": {
             "perks": 18.61,
@@ -1352,7 +1282,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 33.45,
           "items": {
             "perks": 4.5,
@@ -1362,7 +1292,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 21.77,
           "items": {
             "perks": 4.5,
@@ -1497,18 +1427,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 56.58,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 17.55
-          }
-        },
-        {
           "id": "filestar",
-          "rank": 14,
+          "rank": 13,
           "total": 49.58,
           "items": {
             "perks": 25.18,
@@ -1518,7 +1438,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 15,
+          "rank": 14,
           "total": 49.51,
           "items": {
             "perks": 18.61,
@@ -1528,7 +1448,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 16,
+          "rank": 15,
           "total": 45.32,
           "items": {
             "perks": 18.61,
@@ -1538,7 +1458,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 43.59,
           "items": {
             "perks": 30.27,
@@ -1548,7 +1468,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 34.62,
           "items": {
             "perks": 4.5,
@@ -1558,7 +1478,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 22.61,
           "items": {
             "perks": 4.5,
@@ -1693,18 +1613,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 13,
-          "total": 57.75,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5,
-            "web_trend": 18.72
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 50.34,
           "items": {
             "perks": 18.61,
@@ -1714,7 +1624,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 50.22,
           "items": {
             "perks": 25.18,
@@ -1724,7 +1634,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 16,
+          "rank": 15,
           "total": 46.48,
           "items": {
             "perks": 18.61,
@@ -1734,7 +1644,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 42.18,
           "items": {
             "perks": 30.27,
@@ -1744,7 +1654,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 35.1,
           "items": {
             "perks": 4.5,
@@ -1754,7 +1664,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.65,
           "items": {
             "perks": 4.5,
@@ -1879,18 +1789,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 59.28,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5.63,
-            "web_trend": 19.62
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 59.07,
           "items": {
             "perks": 25.18,
@@ -1900,7 +1800,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 50.77,
           "items": {
             "perks": 18.61,
@@ -1910,7 +1810,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 50.57,
           "items": {
             "perks": 25.18,
@@ -1920,7 +1820,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 16,
+          "rank": 15,
           "total": 47.53,
           "items": {
             "perks": 18.61,
@@ -1930,7 +1830,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 40.23,
           "items": {
             "perks": 30.27,
@@ -1940,7 +1840,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 35.42,
           "items": {
             "perks": 4.5,
@@ -1950,7 +1850,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 24.49,
           "items": {
             "perks": 4.5,
@@ -2075,18 +1975,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 60.3,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 5.94,
-            "web_trend": 20.33
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 59.25,
           "items": {
             "perks": 25.18,
@@ -2096,7 +1986,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 50.94,
           "items": {
             "perks": 18.61,
@@ -2106,7 +1996,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 50.43,
           "items": {
             "perks": 25.18,
@@ -2116,7 +2006,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 16,
+          "rank": 15,
           "total": 48.16,
           "items": {
             "perks": 18.61,
@@ -2126,7 +2016,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 39.25,
           "items": {
             "perks": 30.27,
@@ -2136,7 +2026,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 35.15,
           "items": {
             "perks": 4.5,
@@ -2146,7 +2036,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 25.46,
           "items": {
             "perks": 4.5,
@@ -2271,18 +2161,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 60.21,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 6.1,
-            "web_trend": 20.08
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 59.06,
           "items": {
             "perks": 25.18,
@@ -2292,7 +2172,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 50.59,
           "items": {
             "perks": 18.61,
@@ -2302,7 +2182,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 49.74,
           "items": {
             "perks": 25.18,
@@ -2312,7 +2192,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 16,
+          "rank": 15,
           "total": 48.25,
           "items": {
             "perks": 18.61,
@@ -2322,7 +2202,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.76,
           "items": {
             "perks": 30.27,
@@ -2332,7 +2212,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 34.46,
           "items": {
             "perks": 4.5,
@@ -2342,7 +2222,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 26.19,
           "items": {
             "perks": 4.5,
@@ -2467,18 +2347,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 59.93,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 6.18,
-            "web_trend": 19.72
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 58.78,
           "items": {
             "perks": 25.18,
@@ -2488,7 +2358,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 50.24,
           "items": {
             "perks": 18.61,
@@ -2498,7 +2368,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 48.09,
           "items": {
             "perks": 18.61,
@@ -2508,7 +2378,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 47.29,
           "items": {
             "perks": 25.18,
@@ -2518,7 +2388,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.52,
           "items": {
             "perks": 30.27,
@@ -2528,7 +2398,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 33.52,
           "items": {
             "perks": 4.5,
@@ -2538,7 +2408,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 26.04,
           "items": {
             "perks": 4.5,
@@ -2663,18 +2533,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 6.84,
-            "web_trend": 20.13
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.93,
           "items": {
             "perks": 25.18,
@@ -2684,7 +2544,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.96,
           "items": {
             "perks": 18.61,
@@ -2694,7 +2554,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 47.93,
           "items": {
             "perks": 18.61,
@@ -2704,7 +2564,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 45.59,
           "items": {
             "perks": 25.18,
@@ -2714,7 +2574,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.4,
           "items": {
             "perks": 30.27,
@@ -2724,7 +2584,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.91,
           "items": {
             "perks": 4.5,
@@ -2734,7 +2594,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 25.82,
           "items": {
             "perks": 4.5,
@@ -2859,18 +2719,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.49,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.17,
-            "web_trend": 20.29
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.45,
           "items": {
             "perks": 25.18,
@@ -2880,7 +2730,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.76,
           "items": {
             "perks": 18.61,
@@ -2890,7 +2740,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 47.6,
           "items": {
             "perks": 18.61,
@@ -2900,7 +2750,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 44.35,
           "items": {
             "perks": 25.18,
@@ -2910,7 +2760,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.33,
           "items": {
             "perks": 30.27,
@@ -2920,7 +2770,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.5,
           "items": {
             "perks": 4.5,
@@ -2930,7 +2780,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 25.03,
           "items": {
             "perks": 4.5,
@@ -3055,18 +2905,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.69,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.34,
-            "web_trend": 20.32
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.1,
           "items": {
             "perks": 25.18,
@@ -3076,7 +2916,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.58,
           "items": {
             "perks": 18.61,
@@ -3086,7 +2926,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 47.29,
           "items": {
             "perks": 18.61,
@@ -3096,7 +2936,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 43.57,
           "items": {
             "perks": 25.18,
@@ -3106,7 +2946,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.3,
           "items": {
             "perks": 30.27,
@@ -3116,7 +2956,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 32.22,
           "items": {
             "perks": 4.5,
@@ -3126,7 +2966,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 24.46,
           "items": {
             "perks": 4.5,
@@ -3251,18 +3091,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.76,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.42,
-            "web_trend": 20.31
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 56.99,
           "items": {
             "perks": 25.18,
@@ -3272,7 +3102,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.42,
           "items": {
             "perks": 18.61,
@@ -3282,7 +3112,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 47.05,
           "items": {
             "perks": 18.61,
@@ -3292,7 +3122,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 43.14,
           "items": {
             "perks": 25.18,
@@ -3302,7 +3132,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.29,
           "items": {
             "perks": 30.27,
@@ -3312,7 +3142,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 31.96,
           "items": {
             "perks": 4.5,
@@ -3322,7 +3152,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 24.05,
           "items": {
             "perks": 4.5,
@@ -3447,18 +3277,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.75,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.46,
-            "web_trend": 20.26
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 56.98,
           "items": {
             "perks": 25.18,
@@ -3468,7 +3288,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.26,
           "items": {
             "perks": 18.61,
@@ -3478,7 +3298,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 46.8,
           "items": {
             "perks": 18.61,
@@ -3488,7 +3308,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.87,
           "items": {
             "perks": 25.18,
@@ -3498,7 +3318,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -3508,7 +3328,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 31.76,
           "items": {
             "perks": 4.5,
@@ -3518,7 +3338,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 24.13,
           "items": {
             "perks": 4.5,
@@ -3643,18 +3463,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.68,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.48,
-            "web_trend": 20.17
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.11,
           "items": {
             "perks": 25.18,
@@ -3664,7 +3474,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 49.13,
           "items": {
             "perks": 18.61,
@@ -3674,7 +3484,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 46.34,
           "items": {
             "perks": 18.61,
@@ -3684,7 +3494,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.69,
           "items": {
             "perks": 25.18,
@@ -3694,7 +3504,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -3704,7 +3514,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 31.59,
           "items": {
             "perks": 4.5,
@@ -3714,7 +3524,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.94,
           "items": {
             "perks": 4.5,
@@ -3839,18 +3649,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.43,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.49,
-            "web_trend": 19.91
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.32,
           "items": {
             "perks": 25.18,
@@ -3860,7 +3660,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 48.65,
           "items": {
             "perks": 18.61,
@@ -3870,7 +3670,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 45.56,
           "items": {
             "perks": 18.61,
@@ -3880,7 +3680,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.53,
           "items": {
             "perks": 25.18,
@@ -3890,7 +3690,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -3900,7 +3700,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 31.09,
           "items": {
             "perks": 4.5,
@@ -3910,7 +3710,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.6,
           "items": {
             "perks": 4.5,
@@ -4035,18 +3835,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.31,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.5,
-            "web_trend": 19.78
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.42,
           "items": {
             "perks": 25.18,
@@ -4056,7 +3846,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 48.41,
           "items": {
             "perks": 18.61,
@@ -4066,7 +3856,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 45.17,
           "items": {
             "perks": 18.61,
@@ -4076,7 +3866,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.45,
           "items": {
             "perks": 25.18,
@@ -4086,7 +3876,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -4096,7 +3886,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 30.84,
           "items": {
             "perks": 4.5,
@@ -4106,7 +3896,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.43,
           "items": {
             "perks": 4.5,
@@ -4231,18 +4021,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.24,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.5,
-            "web_trend": 19.71
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 57.61,
           "items": {
             "perks": 25.18,
@@ -4252,7 +4032,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.97,
           "items": {
             "perks": 18.61,
@@ -4262,7 +4042,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 44.71,
           "items": {
             "perks": 18.61,
@@ -4272,7 +4052,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.27,
           "items": {
             "perks": 25.18,
@@ -4282,7 +4062,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -4292,7 +4072,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 30.62,
           "items": {
             "perks": 4.5,
@@ -4302,7 +4082,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.02,
           "items": {
             "perks": 4.5,
@@ -4427,18 +4207,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.1,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.5,
-            "web_trend": 19.57
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 58.25,
           "items": {
             "perks": 25.18,
@@ -4448,7 +4218,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.29,
           "items": {
             "perks": 18.61,
@@ -4458,7 +4228,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 44.26,
           "items": {
             "perks": 18.61,
@@ -4468,7 +4238,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.13,
           "items": {
             "perks": 25.18,
@@ -4478,7 +4248,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -4488,7 +4258,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 30.51,
           "items": {
             "perks": 4.5,
@@ -4498,7 +4268,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.06,
           "items": {
             "perks": 4.5,
@@ -4623,18 +4393,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.24,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.5,
-            "web_trend": 19.71
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 58.77,
           "items": {
             "perks": 25.18,
@@ -4644,7 +4404,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.34,
           "items": {
             "perks": 18.61,
@@ -4654,7 +4414,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 44.37,
           "items": {
             "perks": 18.61,
@@ -4664,7 +4424,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 42.61,
           "items": {
             "perks": 25.18,
@@ -4674,7 +4434,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -4684,7 +4444,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 30.88,
           "items": {
             "perks": 4.5,
@@ -4694,7 +4454,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.57,
           "items": {
             "perks": 4.5,
@@ -4819,18 +4579,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 61.47,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.5,
-            "web_trend": 19.94
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 13,
+          "rank": 12,
           "total": 59.23,
           "items": {
             "perks": 25.18,
@@ -4840,7 +4590,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 14,
+          "rank": 13,
           "total": 47.59,
           "items": {
             "perks": 18.61,
@@ -4850,7 +4600,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 15,
+          "rank": 14,
           "total": 44.61,
           "items": {
             "perks": 18.61,
@@ -4860,7 +4610,7 @@
         },
         {
           "id": "filestar",
-          "rank": 16,
+          "rank": 15,
           "total": 43.26,
           "items": {
             "perks": 25.18,
@@ -4870,7 +4620,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 17,
+          "rank": 16,
           "total": 38.28,
           "items": {
             "perks": 30.27,
@@ -4880,7 +4630,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 18,
+          "rank": 17,
           "total": 31.32,
           "items": {
             "perks": 4.5,
@@ -4890,7 +4640,7 @@
         },
         {
           "id": "filecity",
-          "rank": 19,
+          "rank": 18,
           "total": 23.36,
           "items": {
             "perks": 4.5,
@@ -5005,18 +4755,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 11,
-          "total": 62.07,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.65,
-            "web_trend": 20.39
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 12,
+          "rank": 11,
           "total": 60.11,
           "items": {
             "perks": 25.18,
@@ -5026,7 +4766,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 48.39,
           "items": {
             "perks": 18.61,
@@ -5036,7 +4776,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 45.36,
           "items": {
             "perks": 18.61,
@@ -5046,7 +4786,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 43.99,
           "items": {
             "perks": 25.18,
@@ -5056,7 +4796,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 38.35,
           "items": {
             "perks": 30.27,
@@ -5066,7 +4806,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 32.28,
           "items": {
             "perks": 4.5,
@@ -5076,7 +4816,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 23.17,
           "items": {
             "perks": 4.5,
@@ -5191,18 +4931,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 11,
-          "total": 62.54,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.72,
-            "web_trend": 20.79
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 12,
+          "rank": 11,
           "total": 60.79,
           "items": {
             "perks": 25.18,
@@ -5212,7 +4942,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 48.84,
           "items": {
             "perks": 18.61,
@@ -5222,7 +4952,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 45.84,
           "items": {
             "perks": 18.61,
@@ -5232,7 +4962,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 44.73,
           "items": {
             "perks": 25.18,
@@ -5242,7 +4972,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 37.72,
           "items": {
             "perks": 30.27,
@@ -5252,7 +4982,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 33.05,
           "items": {
             "perks": 4.5,
@@ -5262,7 +4992,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 24.69,
           "items": {
             "perks": 4.5,
@@ -5377,18 +5107,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 11,
-          "total": 62.4,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.76,
-            "web_trend": 20.61
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 12,
+          "rank": 11,
           "total": 61.51,
           "items": {
             "perks": 25.18,
@@ -5398,7 +5118,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 49.32,
           "items": {
             "perks": 18.61,
@@ -5408,7 +5128,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 47.3,
           "items": {
             "perks": 18.61,
@@ -5418,7 +5138,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 43.84,
           "items": {
             "perks": 25.18,
@@ -5428,7 +5148,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 37.41,
           "items": {
             "perks": 30.27,
@@ -5438,7 +5158,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 32.79,
           "items": {
             "perks": 4.5,
@@ -5448,7 +5168,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 26.02,
           "items": {
             "perks": 4.5,
@@ -5563,18 +5283,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 11,
-          "total": 62.44,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.78,
-            "web_trend": 20.63
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 12,
+          "rank": 11,
           "total": 62.03,
           "items": {
             "perks": 25.18,
@@ -5584,7 +5294,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 49.84,
           "items": {
             "perks": 18.61,
@@ -5594,7 +5304,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 48.2,
           "items": {
             "perks": 18.61,
@@ -5604,7 +5314,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 43.68,
           "items": {
             "perks": 25.18,
@@ -5614,7 +5324,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 37.25,
           "items": {
             "perks": 30.27,
@@ -5624,7 +5334,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 32.84,
           "items": {
             "perks": 4.5,
@@ -5634,7 +5344,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 26.94,
           "items": {
             "perks": 4.5,
@@ -5749,18 +5459,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 11,
-          "total": 62.74,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.79,
-            "web_trend": 20.92
-          }
-        },
-        {
           "id": "todisk",
-          "rank": 12,
+          "rank": 11,
           "total": 62.68,
           "items": {
             "perks": 25.18,
@@ -5770,7 +5470,7 @@
         },
         {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 50.56,
           "items": {
             "perks": 18.61,
@@ -5780,7 +5480,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 48.9,
           "items": {
             "perks": 18.61,
@@ -5790,7 +5490,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 44.78,
           "items": {
             "perks": 25.18,
@@ -5800,7 +5500,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 36.51,
           "items": {
             "perks": 30.27,
@@ -5810,7 +5510,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 33.31,
           "items": {
             "perks": 4.5,
@@ -5820,7 +5520,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 27.93,
           "items": {
             "perks": 4.5,
@@ -5945,18 +5645,8 @@
           }
         },
         {
-          "id": "tple",
-          "rank": 12,
-          "total": 62.99,
-          "items": {
-            "perks": 34.03,
-            "web_rank": 7.79,
-            "web_trend": 21.17
-          }
-        },
-        {
           "id": "yesfile",
-          "rank": 13,
+          "rank": 12,
           "total": 51.16,
           "items": {
             "perks": 18.61,
@@ -5966,7 +5656,7 @@
         },
         {
           "id": "filebogo",
-          "rank": 14,
+          "rank": 13,
           "total": 49.38,
           "items": {
             "perks": 18.61,
@@ -5976,7 +5666,7 @@
         },
         {
           "id": "filestar",
-          "rank": 15,
+          "rank": 14,
           "total": 45.53,
           "items": {
             "perks": 25.18,
@@ -5986,7 +5676,7 @@
         },
         {
           "id": "ssadafile",
-          "rank": 16,
+          "rank": 15,
           "total": 36.14,
           "items": {
             "perks": 30.27,
@@ -5996,7 +5686,7 @@
         },
         {
           "id": "filemaru",
-          "rank": 17,
+          "rank": 16,
           "total": 33.73,
           "items": {
             "perks": 4.5,
@@ -6006,7 +5696,7 @@
         },
         {
           "id": "filecity",
-          "rank": 18,
+          "rank": 17,
           "total": 28.71,
           "items": {
             "perks": 4.5,

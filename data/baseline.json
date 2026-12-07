@@ -164,21 +164,8 @@
       }
     },
     {
-      "id": "tple",
-      "rank": 13,
-      "prev": null,
-      "isNew": false,
-      "total": 53.86,
-      "stars": 4.3,
-      "items": {
-        "perks": 34.03,
-        "web_rank": 5,
-        "web_trend": 14.83
-      }
-    },
-    {
       "id": "yesfile",
-      "rank": 14,
+      "rank": 13,
       "prev": null,
       "isNew": false,
       "total": 47.38,
@@ -191,7 +178,7 @@
     },
     {
       "id": "ssadafile",
-      "rank": 15,
+      "rank": 14,
       "prev": null,
       "isNew": false,
       "total": 45.77,
@@ -204,7 +191,7 @@
     },
     {
       "id": "filestar",
-      "rank": 16,
+      "rank": 15,
       "prev": null,
       "isNew": false,
       "total": 42.95,
@@ -217,7 +204,7 @@
     },
     {
       "id": "filebogo",
-      "rank": 17,
+      "rank": 16,
       "prev": null,
       "isNew": false,
       "total": 42,
@@ -230,7 +217,7 @@
     },
     {
       "id": "filemaru",
-      "rank": 18,
+      "rank": 17,
       "prev": null,
       "isNew": false,
       "total": 32.27,
@@ -243,7 +230,7 @@
     },
     {
       "id": "filecity",
-      "rank": 19,
+      "rank": 18,
       "prev": null,
       "isNew": false,
       "total": 17.95,

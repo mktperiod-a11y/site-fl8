@@ -305,35 +305,6 @@
       "affiliate": false
     },
     {
-      "id": "tple",
-      "name": "티플",
-      "status": "excluded",
-      "url": "https://www.tple.co.kr/",
-      "domains": [
-        "tple.co.kr"
-      ],
-      "playId": "kr.co.tple.downapp",
-      "appStoreId": null,
-      "logoSrc": "https://image3.tple.co.kr/_siteLogo/177491988068267.png",
-      "perks": [
-        {
-          "kind": "join",
-          "text": "본인인증 1,000B"
-        },
-        {
-          "kind": "event",
-          "text": "방송 100원 이용"
-        }
-      ],
-      "operator": {
-        "name": "(주)티플미디어",
-        "bizNo": null,
-        "from": "app"
-      },
-      "domainYear": 2007,
-      "affiliate": false
-    },
-    {
       "id": "ggulfile",
       "name": "꿀파일",
       "status": "excluded",
