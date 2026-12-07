@@ -307,7 +307,7 @@
     {
       "id": "tple",
       "name": "티플",
-      "status": "active",
+      "status": "excluded",
       "url": "https://www.tple.co.kr/",
       "domains": [
         "tple.co.kr"
