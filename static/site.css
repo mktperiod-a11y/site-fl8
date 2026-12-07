@@ -1444,3 +1444,69 @@ ul {
 .va-policy p + p {
   margin-top: 6px;
 }
+
+/* ---- footer ---- */
+.va-foot__in {
+  display: block;
+  padding-top: 36px;
+  padding-bottom: 32px;
+}
+.va-foot__top {
+  display: grid;
+  gap: 24px;
+}
+.va-foot__brand {
+  font-size: 16px;
+}
+.va-foot__about p + p {
+  margin-top: 4px;
+  color: var(--va-sub);
+  font-size: 14px;
+}
+.va-foot__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.va-foot__h {
+  margin-bottom: 4px;
+  color: var(--va-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+.va-foot__col ul {
+  display: grid;
+}
+.va-foot__col a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--va-sub);
+  font-size: 14px;
+  text-decoration: none;
+}
+.va-foot__col a:hover {
+  text-decoration: underline;
+}
+.va-foot__bottom {
+  display: grid;
+  gap: 4px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--va-line-strong);
+  color: var(--va-faint);
+  font-size: 13px;
+}
+.va-foot__copy {
+  color: var(--va-faint);
+}
+@media (min-width: 768px) {
+  .va-foot__top {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+  .va-foot__cols {
+    grid-template-columns: repeat(2, 160px);
+    gap: 32px;
+  }
+}

@@ -155,33 +155,46 @@ function header(depth, current) {
 function footer(depth) {
   const r = rel(depth);
   const affiliate = vendors.some((v) => v.status === 'active' && v.affiliate);
+  const col = (title, links) =>
+    h(
+      'nav',
+      { class: 'va-foot__col', 'aria-label': title },
+      h('p', { class: 'va-foot__h' }, title),
+      h('ul', links.map(([href, label]) => h('li', h('a', { href }, label)))),
+    );
   return h(
     'footer',
     { class: 'va-foot' },
     h(
       'div',
       { class: 'va-wrap va-foot__in' },
-      h('p', { class: 'va-foot__brand' }, site.brand),
-      site.publisher ? h('p', `${site.brand}는 ${site.publisher}가 운영하는 웹하드 비교 서비스예요.`) : null,
       h(
-        'p',
-        { class: 'va-foot__links' },
-        h('a', { href: r }, '웹하드 순위'),
-        ' ',
-        h('a', { href: `${r}benefits/` }, '혜택별 추천'),
-        ' ',
-        h('a', { href: `${r}guide/` }, '기준 안내'),
+        'div',
+        { class: 'va-foot__top' },
+        h(
+          'div',
+          { class: 'va-foot__about' },
+          h('p', { class: 'va-foot__brand' }, site.brand),
+          site.publisher ? h('p', `${site.publisher}가 운영하는 웹하드 비교 서비스예요.`) : null,
+        ),
+        h(
+          'div',
+          { class: 'va-foot__cols' },
+          col('서비스', [
+            [r, '웹하드 순위'],
+            [`${r}benefits/`, '혜택별 추천'],
+            [`${r}guide/`, '기준 안내'],
+          ]),
+          (site.policies || []).length ? col('안내', site.policies.map((pl) => [`${r}${pl.slug}/`, pl.title])) : null,
+        ),
       ),
-      (site.policies || []).length
-        ? h(
-            'p',
-            { class: 'va-foot__links va-foot__policy' },
-            site.policies.flatMap((pl, i) => [i ? ' ' : null, h('a', { href: `${r}${pl.slug}/` }, pl.title)]),
-          )
-        : null,
-      h('p', `순위와 혜택은 참고용이에요. 서비스 이용 조건은 각 공식 사이트 안내를 따라요. ${cadence.word} 갱신해요.`),
-      affiliate ? h('p', '일부 바로가기는 제휴 링크예요.') : null,
-      h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}. 무단 전재·재배포 금지`),
+      h(
+        'div',
+        { class: 'va-foot__bottom' },
+        h('p', `순위와 혜택은 참고용이에요. 이용 조건은 각 서비스 공식 안내를 따라요. ${cadence.word} 갱신해요.`),
+        affiliate ? h('p', '일부 바로가기는 제휴 링크예요.') : null,
+        h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}. 무단 전재·재배포 금지`),
+      ),
     ),
   );
 }
