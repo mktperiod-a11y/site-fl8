@@ -182,7 +182,7 @@ function footer(depth) {
         : null,
       h('p', `순위와 혜택은 참고용이에요. 서비스 이용 조건은 각 공식 사이트 안내를 따라요. ${cadence.word} 갱신해요.`),
       affiliate ? h('p', '일부 바로가기는 제휴 링크예요.') : null,
-      h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}`),
+      h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}. 무단 전재·재배포 금지`),
     ),
   );
 }
