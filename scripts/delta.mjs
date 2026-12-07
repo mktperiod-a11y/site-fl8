@@ -117,6 +117,7 @@ function head({ title, desc, path: p, depth, robots = 'index,follow', ld = null,
     h('meta', { property: 'og:locale', content: 'ko_KR' }),
     h('meta', { name: 'twitter:card', content: 'summary_large_image' }),
     h('link', { rel: 'icon', href: `${r}a/brand/mark.svg?v=${V.mark}`, type: 'image/svg+xml' }),
+    h('link', { rel: 'icon', href: `${r}a/brand/icon-96.png`, sizes: '96x96', type: 'image/png' }),
     h('link', { rel: 'icon', href: `${r}a/brand/icon-32.png`, sizes: '32x32', type: 'image/png' }),
     h('link', { rel: 'apple-touch-icon', href: `${r}a/brand/icon-180.png` }),
     h('link', { rel: 'preload', href: `${r}a/fonts/pd-400.woff2`, as: 'font', type: 'font/woff2', crossorigin: true }),
@@ -931,6 +932,7 @@ function build404() {
 // ---------- text files ----------
 function buildText(perkPaths, policyPaths = []) {
   const pages = ['', 'benefits/', 'guide/', ...policyPaths, ...perkPaths.filter((p) => p !== 'benefits/'), ...shown.map((e) => `webhard/${e.id}/`)];
+  fs.copyFileSync(path.join(ROOT, 'static', 'favicon.ico'), path.join(OUT, 'favicon.ico'));
   fs.writeFileSync(
     path.join(OUT, 'robots.txt'),
     `User-agent: *\nAllow: /\nDisallow: /go/\n${ABSOLUTE ? `\nSitemap: ${SITE_URL}/sitemap.xml\n` : ''}`,
