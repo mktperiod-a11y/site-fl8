@@ -1434,3 +1434,20 @@ ul {
       height: 34px;
   }
 }
+
+.va-policy + .va-policy {
+  margin-top: var(--va-gap-lg);
+}
+.va-policy .va-h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+.va-policy p {
+  max-width: 44em;
+  color: var(--va-sub);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.va-policy p + p {
+  margin-top: 6px;
+}

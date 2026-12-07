@@ -173,6 +173,13 @@ function footer(depth) {
         ' ',
         h('a', { href: `${r}guide/` }, '기준 안내'),
       ),
+      (site.policies || []).length
+        ? h(
+            'p',
+            { class: 'va-foot__links va-foot__policy' },
+            site.policies.flatMap((pl, i) => [i ? ' ' : null, h('a', { href: `${r}${pl.slug}/` }, pl.title)]),
+          )
+        : null,
       h('p', `순위와 혜택은 참고용이에요. 서비스 이용 조건은 각 공식 사이트 안내를 따라요. ${cadence.word} 갱신해요.`),
       affiliate ? h('p', '일부 바로가기는 제휴 링크예요.') : null,
       h('p', { class: 'va-foot__copy' }, `© ${Y} ${site.publisher || site.brand}`),
@@ -847,6 +854,42 @@ function buildGo(v) {
   write(`go/${v.id}/index.html`, html);
 }
 
+// ---------- policy pages ----------
+function buildPolicies() {
+  const out = [];
+  for (const pl of site.policies || []) {
+    const depth = 1;
+    const p = `${pl.slug}/`;
+    const body = [
+      pageHead(pl.title, pl.lede),
+      pl.sections.map((sec) =>
+        h(
+          'section',
+          { class: 'va-policy' },
+          h('h2', { class: 'va-h2' }, sec.h),
+          sec.p.map((t) => h('p', t.replace('{cadence}', cadence.word))),
+        ),
+      ),
+      h('p', { class: 'va-note' }, `최근 수정: ${Y}년 ${M}월`),
+    ];
+    write(
+      `${p}index.html`,
+      shell({
+        depth,
+        current: null,
+        headOpts: {
+          title: `${pl.title} | ${site.brand} 웹하드 순위·가입 혜택 비교`,
+          desc: `${site.brand}의 ${pl.title}이에요. ${pl.lede} ${site.brand}는 ${site.publisher || site.brand}가 운영하는 웹하드 비교 서비스예요.`,
+          path: p,
+        },
+        body,
+      }),
+    );
+    out.push(p);
+  }
+  return out;
+}
+
 // ---------- 404 ----------
 function build404() {
   const style = `body{margin:0;padding:48px 16px;font:16px/1.6 sans-serif;color:#1f1b19;word-break:keep-all}`;
@@ -884,8 +927,8 @@ function build404() {
 }
 
 // ---------- text files ----------
-function buildText(perkPaths) {
-  const pages = ['', 'benefits/', 'guide/', ...perkPaths.filter((p) => p !== 'benefits/'), ...shown.map((e) => `webhard/${e.id}/`)];
+function buildText(perkPaths, policyPaths = []) {
+  const pages = ['', 'benefits/', 'guide/', ...policyPaths, ...perkPaths.filter((p) => p !== 'benefits/'), ...shown.map((e) => `webhard/${e.id}/`)];
   fs.writeFileSync(
     path.join(OUT, 'robots.txt'),
     `User-agent: *\nAllow: /\nDisallow: /go/\n${ABSOLUTE ? `\nSitemap: ${SITE_URL}/sitemap.xml\n` : ''}`,
@@ -924,10 +967,11 @@ function buildText(perkPaths) {
 buildHome();
 shown.forEach((e, i) => buildVendor(byId.get(e.id), i));
 buildGuide();
+const policyPaths = buildPolicies();
 const perkPaths = buildPerks();
 for (const v of vendors) if (v.status === 'active' && v.url) buildGo(v);
 build404();
-buildText(perkPaths);
+buildText(perkPaths, policyPaths);
 
 // remove internal notes from copied assets
 for (const f of fs.readdirSync(A, { recursive: true })) {
