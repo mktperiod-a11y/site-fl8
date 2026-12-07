@@ -305,43 +305,6 @@
       "affiliate": false
     },
     {
-      "id": "ggulfile",
-      "name": "꿀파일",
-      "status": "excluded",
-      "url": "https://ggulfile.com/",
-      "domains": [
-        "ggulfile.com"
-      ],
-      "playId": "com.ggulfile.app.ggulfile_app",
-      "appStoreId": null,
-      "logoSrc": "https://ggulfile.com/images/new_logo.png",
-      "perks": [
-        {
-          "kind": "join",
-          "text": "가입 300P"
-        },
-        {
-          "kind": "event",
-          "text": "페이백 이벤트"
-        }
-      ],
-      "operator": {
-        "name": "주식회사 비이커뮤니케이션",
-        "bizNo": "751-81-03481",
-        "from": "footer"
-      },
-      "domainYear": 2024,
-      "affiliate": false,
-      "logoFix": {
-        "crop": [
-          338,
-          0,
-          358,
-          122
-        ]
-      }
-    },
-    {
       "id": "filemaru",
       "name": "파일마루",
       "status": "active",
