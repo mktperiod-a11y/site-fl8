@@ -42,7 +42,7 @@ const RULES = [
   ['email', /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/],
   ['phone', /(?<![\d-])(0\d{1,2}-\d{3,4}-\d{4}|1[5-9]\d{2}-\d{4})(?![\d-])/],
   ['token', /\b(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{30,}|xox[bpa]-[A-Za-z0-9-]{10,}|sk-[A-Za-z0-9]{20,})/],
-  ['verification code', /google-site-verification|msvalidate\.01|naver-site-verification/i],
+  ['verification code', /google-site-verification|msvalidate\.01/i],
   ['analytics id', /\b(G-[A-Z0-9]{8,}|UA-\d{4,}-\d+|GTM-[A-Z0-9]{5,}|ca-pub-\d{10,})\b/],
   ['author meta', /<meta\s+name="author"/i],
 ];
