@@ -832,7 +832,8 @@ function buildPerks() {
 
 // ---------- redirect pages ----------
 function buildGo(v) {
-  const enc = Buffer.from(v.url, 'utf8').toString('base64').split('').reverse().join('');
+  const to = v.goUrl || v.url;
+  const enc = Buffer.from(to, 'utf8').toString('base64').split('').reverse().join('');
   const script = `var u=document.getElementById('d').dataset.u;location.replace(atob(u.split('').reverse().join('')));`;
   const html = documentHTML(
     h(
@@ -850,7 +851,7 @@ function buildGo(v) {
       h(
         'body',
         h('p', { id: 'd', 'data-u': enc }, `${v.name} 공식 사이트로 이동하고 있어요.`),
-        h('noscript', h('p', h('a', { href: v.url, rel: 'nofollow' }, `${v.name} 공식 사이트 열기`))),
+        h('noscript', h('p', h('a', { href: to, rel: v.goUrl ? 'sponsored nofollow' : 'nofollow' }, `${v.name} 공식 사이트 열기`))),
         h('script', raw(script)),
       ),
     ),

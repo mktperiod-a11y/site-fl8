@@ -106,7 +106,7 @@ test('redirect pages decode to the official address', () => {
   for (const v of vendors.filter((x) => x.status === 'active' && x.url)) {
     const s = read(out.real, `go/${v.id}/index.html`);
     const enc = s.match(/data-u="([^"]+)"/)[1];
-    assert.equal(Buffer.from(enc.split('').reverse().join(''), 'base64').toString('utf8'), v.url);
+    assert.equal(Buffer.from(enc.split('').reverse().join(''), 'base64').toString('utf8'), v.goUrl || v.url);
     assert.ok(/noindex,nofollow/.test(s));
   }
 });

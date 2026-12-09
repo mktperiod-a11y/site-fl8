@@ -27,10 +27,11 @@
         "from": "app"
       },
       "domainYear": 2008,
-      "affiliate": false,
+      "affiliate": true,
       "logoFix": {
         "clearLight": true
-      }
+      },
+      "goUrl": "https://ondisk.co.kr/mbridge.php?iw=md&inpid=fileland&j=2"
     },
     {
       "id": "kdisk",
@@ -59,7 +60,7 @@
         "from": "app"
       },
       "domainYear": 2008,
-      "affiliate": false,
+      "affiliate": true,
       "logoFix": {
         "crop": [
           6,
@@ -67,7 +68,8 @@
           154,
           50
         ]
-      }
+      },
+      "goUrl": "https://kdisk.co.kr/mbridge.php?iw=md&inpid=fileland&j=2"
     },
     {
       "id": "filebogo",
