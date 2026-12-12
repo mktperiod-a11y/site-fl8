@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "scale": 100,
   "criteria": [
     "perks",
@@ -12,11 +12,11 @@
       "rank": 1,
       "prev": 1,
       "isNew": false,
-      "total": 91.94,
+      "total": 92.55,
       "stars": 4.9,
       "items": {
-        "perks": 39.4,
-        "web_rank": 22.55,
+        "perks": 39.49,
+        "web_rank": 23.07,
         "web_trend": 29.99
       }
     },
@@ -25,12 +25,12 @@
       "rank": 2,
       "prev": 2,
       "isNew": false,
-      "total": 87.74,
+      "total": 87.64,
       "stars": 4.8,
       "items": {
         "perks": 42.26,
-        "web_rank": 22.89,
-        "web_trend": 22.59
+        "web_rank": 22.54,
+        "web_trend": 22.84
       }
     },
     {
@@ -38,12 +38,12 @@
       "rank": 3,
       "prev": 3,
       "isNew": false,
-      "total": 86.73,
+      "total": 87.06,
       "stars": 4.8,
       "items": {
-        "perks": 39.4,
+        "perks": 39.49,
         "web_rank": 25,
-        "web_trend": 22.33
+        "web_trend": 22.57
       }
     },
     {
@@ -51,12 +51,12 @@
       "rank": 4,
       "prev": 4,
       "isNew": false,
-      "total": 86.04,
+      "total": 86.21,
       "stars": 4.8,
       "items": {
         "perks": 43.44,
         "web_rank": 19.38,
-        "web_trend": 23.22
+        "web_trend": 23.39
       }
     },
     {
@@ -64,12 +64,12 @@
       "rank": 5,
       "prev": 5,
       "isNew": false,
-      "total": 81.32,
+      "total": 81.65,
       "stars": 4.7,
       "items": {
         "perks": 45,
-        "web_rank": 13.78,
-        "web_trend": 22.54
+        "web_rank": 13.77,
+        "web_trend": 22.88
       }
     },
     {
@@ -77,12 +77,12 @@
       "rank": 6,
       "prev": 6,
       "isNew": false,
-      "total": 78.48,
+      "total": 78.57,
       "stars": 4.7,
       "items": {
         "perks": 45,
-        "web_rank": 10.96,
-        "web_trend": 22.52
+        "web_rank": 10.95,
+        "web_trend": 22.62
       }
     },
     {
@@ -90,51 +90,51 @@
       "rank": 7,
       "prev": 7,
       "isNew": false,
-      "total": 76.46,
+      "total": 76.62,
       "stars": 4.6,
       "items": {
-        "perks": 35.31,
-        "web_rank": 17.98,
-        "web_trend": 23.17
-      }
-    },
-    {
-      "id": "filejo",
-      "rank": 8,
-      "prev": 8,
-      "isNew": false,
-      "total": 73.29,
-      "stars": 4.6,
-      "items": {
-        "perks": 31.21,
-        "web_rank": 21.14,
-        "web_trend": 20.94
+        "perks": 35.3,
+        "web_rank": 17.97,
+        "web_trend": 23.35
       }
     },
     {
       "id": "geniefile",
-      "rank": 9,
+      "rank": 8,
       "prev": 9,
       "isNew": false,
-      "total": 72.76,
+      "total": 73.05,
       "stars": 4.6,
       "items": {
         "perks": 42.26,
         "web_rank": 6.71,
-        "web_trend": 23.79
+        "web_trend": 24.08
       }
     },
     {
       "id": "filenori",
-      "rank": 10,
+      "rank": 9,
       "prev": 10,
       "isNew": false,
-      "total": 72.32,
+      "total": 72.63,
       "stars": 4.6,
       "items": {
-        "perks": 35.31,
-        "web_rank": 15.17,
-        "web_trend": 21.84
+        "perks": 35.3,
+        "web_rank": 15.16,
+        "web_trend": 22.17
+      }
+    },
+    {
+      "id": "filejo",
+      "rank": 10,
+      "prev": 8,
+      "isNew": false,
+      "total": 72.54,
+      "stars": 4.6,
+      "items": {
+        "perks": 31.2,
+        "web_rank": 20.96,
+        "web_trend": 20.38
       }
     },
     {
@@ -142,12 +142,12 @@
       "rank": 11,
       "prev": null,
       "isNew": false,
-      "total": 64.99,
+      "total": 65.24,
       "stars": 4.5,
       "items": {
-        "perks": 25.79,
-        "web_rank": 16.58,
-        "web_trend": 22.62
+        "perks": 25.8,
+        "web_rank": 16.57,
+        "web_trend": 22.87
       }
     },
     {
@@ -155,12 +155,12 @@
       "rank": 12,
       "prev": null,
       "isNew": false,
-      "total": 51.27,
+      "total": 51.46,
       "stars": 4.3,
       "items": {
-        "perks": 16.64,
-        "web_rank": 12.37,
-        "web_trend": 22.26
+        "perks": 16.61,
+        "web_rank": 12.36,
+        "web_trend": 22.49
       }
     },
     {
@@ -168,12 +168,12 @@
       "rank": 13,
       "prev": null,
       "isNew": false,
-      "total": 47.41,
+      "total": 47.6,
       "stars": 4.2,
       "items": {
-        "perks": 16.64,
-        "web_rank": 8.19,
-        "web_trend": 22.58
+        "perks": 16.61,
+        "web_rank": 8.16,
+        "web_trend": 22.83
       }
     },
     {
@@ -181,12 +181,12 @@
       "rank": 14,
       "prev": null,
       "isNew": false,
-      "total": 46.5,
+      "total": 46.76,
       "stars": 4.2,
       "items": {
-        "perks": 23.31,
-        "web_rank": 3.89,
-        "web_trend": 19.3
+        "perks": 23.28,
+        "web_rank": 3.9,
+        "web_trend": 19.58
       }
     },
     {
@@ -194,12 +194,12 @@
       "rank": 15,
       "prev": null,
       "isNew": false,
-      "total": 36.62,
-      "stars": 4,
+      "total": 36.95,
+      "stars": 4.1,
       "items": {
         "perks": 4.5,
-        "web_rank": 9.52,
-        "web_trend": 22.6
+        "web_rank": 9.53,
+        "web_trend": 22.92
       }
     },
     {
@@ -207,10 +207,10 @@
       "rank": 16,
       "prev": null,
       "isNew": false,
-      "total": 35.1,
+      "total": 35.09,
       "stars": 4,
       "items": {
-        "perks": 29.59,
+        "perks": 29.58,
         "web_rank": 2.51,
         "web_trend": 3
       }
@@ -220,12 +220,12 @@
       "rank": 17,
       "prev": null,
       "isNew": false,
-      "total": 31.87,
+      "total": 32.04,
       "stars": 4,
       "items": {
         "perks": 4.5,
         "web_rank": 5.31,
-        "web_trend": 22.06
+        "web_trend": 22.23
       }
     }
   ],
