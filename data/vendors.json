@@ -364,35 +364,6 @@
       "affiliate": false
     },
     {
-      "id": "filecity",
-      "name": "파일시티",
-      "status": "active",
-      "url": "https://www.filecity.co.kr/",
-      "domains": [
-        "filecity.co.kr"
-      ],
-      "playId": null,
-      "appStoreId": "6514282151",
-      "logoSrc": "https://www.filecity.co.kr/img/logo2.png",
-      "perks": [
-        {
-          "kind": "join",
-          "text": "첫 달 자유이용권 100원"
-        },
-        {
-          "kind": "event",
-          "text": "출근 시간 콘텐츠 무료"
-        }
-      ],
-      "operator": {
-        "name": "(주)엔티웍스",
-        "bizNo": "363-81-02500",
-        "from": "footer"
-      },
-      "domainYear": 2008,
-      "affiliate": false
-    },
-    {
       "id": "todisk",
       "name": "투디스크",
       "status": "active",

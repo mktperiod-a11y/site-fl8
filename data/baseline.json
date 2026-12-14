@@ -214,19 +214,6 @@
         "web_rank": 8.75,
         "web_trend": 19.02
       }
-    },
-    {
-      "id": "filecity",
-      "rank": 17,
-      "prev": null,
-      "isNew": false,
-      "total": 17.95,
-      "stars": 3.8,
-      "items": {
-        "perks": 4.5,
-        "web_rank": 3.75,
-        "web_trend": 9.7
-      }
     }
   ],
   "pending": [],
