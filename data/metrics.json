@@ -11852,7 +11852,268 @@
           "events": 2
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "web": {
+        "ondisk": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "kdisk": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filebogo": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "yesfile": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "wedisk": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filenori": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filekuki": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filesun": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filejo": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filemong": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filemaru": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "ssadafile": {
+          "s": "ok",
+          "d": "2026-12-09"
+        },
+        "todisk": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "filestar": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "geniefile": {
+          "s": "ok",
+          "d": "2026-12-15"
+        },
+        "bigfile": {
+          "s": "ok",
+          "d": "2026-12-15"
+        }
+      },
+      "app": {
+        "ondisk": {
+          "s": "ok",
+          "installs": 500000,
+          "exact": 978572,
+          "rating": 4.8,
+          "ratings": 15493
+        },
+        "kdisk": {
+          "s": "ok",
+          "installs": 50000,
+          "exact": 67486,
+          "rating": 4.9,
+          "ratings": 625
+        },
+        "filebogo": {
+          "s": "ok",
+          "installs": 100000,
+          "exact": 194218,
+          "rating": 3.5,
+          "ratings": 4036
+        },
+        "yesfile": {
+          "s": "ok",
+          "installs": 500000,
+          "exact": 694207,
+          "rating": 3.8,
+          "ratings": 1625
+        },
+        "wedisk": {
+          "s": "absent"
+        },
+        "filenori": {
+          "s": "ok",
+          "installs": 50000,
+          "exact": 88473,
+          "rating": 4.3,
+          "ratings": 215
+        },
+        "filekuki": {
+          "s": "ok",
+          "installs": 50000,
+          "exact": 61856,
+          "rating": 4.6,
+          "ratings": 1221
+        },
+        "filesun": {
+          "s": "ok",
+          "installs": 500000,
+          "exact": 789484,
+          "rating": 4.7,
+          "ratings": 15226
+        },
+        "filejo": {
+          "s": "ok",
+          "installs": 100000,
+          "exact": 306129,
+          "rating": 4.3,
+          "ratings": 458
+        },
+        "filemong": {
+          "s": "ok",
+          "installs": 100000,
+          "exact": 265020,
+          "rating": 4.8,
+          "ratings": 5039
+        },
+        "filemaru": {
+          "s": "ok",
+          "installs": 100000,
+          "exact": 226004,
+          "rating": 2.4,
+          "ratings": 752
+        },
+        "ssadafile": {
+          "s": "ok",
+          "installs": 100000,
+          "exact": 232734,
+          "rating": 4.5,
+          "ratings": 2173
+        },
+        "todisk": {
+          "s": "ok",
+          "installs": 50000,
+          "exact": 73517,
+          "rating": 3.1,
+          "ratings": 223
+        },
+        "filestar": {
+          "s": "ok",
+          "installs": 10000,
+          "exact": 16912,
+          "rating": 3.6,
+          "ratings": 23
+        },
+        "geniefile": {
+          "s": "ok",
+          "installs": 5000,
+          "exact": 8914,
+          "rating": 4.9,
+          "ratings": 146
+        },
+        "bigfile": {
+          "s": "ok",
+          "installs": 50000,
+          "exact": 59971,
+          "rating": 3.9,
+          "ratings": 82
+        }
+      },
+      "perks": {
+        "ondisk": {
+          "s": "ok",
+          "join": 10000,
+          "events": 1
+        },
+        "kdisk": {
+          "s": "ok",
+          "join": 10000,
+          "events": 1
+        },
+        "filebogo": {
+          "s": "ok",
+          "join": 1000,
+          "events": 0
+        },
+        "yesfile": {
+          "s": "ok",
+          "join": 1000,
+          "events": 0
+        },
+        "wedisk": {
+          "s": "ok",
+          "join": 2000,
+          "events": 1
+        },
+        "filenori": {
+          "s": "ok",
+          "join": 2000,
+          "events": 1
+        },
+        "filekuki": {
+          "s": "ok",
+          "join": 1000,
+          "events": 2
+        },
+        "filesun": {
+          "s": "ok",
+          "join": 300,
+          "events": 2
+        },
+        "filejo": {
+          "s": "ok",
+          "join": 500,
+          "events": 1
+        },
+        "filemong": {
+          "s": "ok",
+          "join": 1000,
+          "events": 2
+        },
+        "filemaru": {
+          "s": "ok",
+          "join": 0,
+          "events": 1
+        },
+        "ssadafile": {
+          "s": "ok",
+          "join": 300,
+          "events": 1
+        },
+        "todisk": {
+          "s": "ok",
+          "join": 0,
+          "events": 2
+        },
+        "filestar": {
+          "s": "ok",
+          "join": 5000,
+          "events": 0
+        },
+        "geniefile": {
+          "s": "ok",
+          "join": 300,
+          "events": 2
+        },
+        "bigfile": {
+          "s": "ok",
+          "join": 500,
+          "events": 2
+        }
+      }
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
