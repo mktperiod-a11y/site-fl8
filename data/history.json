@@ -7303,6 +7303,172 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "scale": 100,
+      "list": [
+        {
+          "id": "kdisk",
+          "rank": 1,
+          "total": 93.05,
+          "items": {
+            "perks": 39.57,
+            "web_rank": 23.49,
+            "web_trend": 29.99
+          }
+        },
+        {
+          "id": "ondisk",
+          "rank": 2,
+          "total": 89.71,
+          "items": {
+            "perks": 39.57,
+            "web_rank": 25,
+            "web_trend": 25.14
+          }
+        },
+        {
+          "id": "filesun",
+          "rank": 3,
+          "total": 88.84,
+          "items": {
+            "perks": 42.26,
+            "web_rank": 22.01,
+            "web_trend": 24.57
+          }
+        },
+        {
+          "id": "bigfile",
+          "rank": 4,
+          "total": 87.6,
+          "items": {
+            "perks": 43.44,
+            "web_rank": 19.01,
+            "web_trend": 25.15
+          }
+        },
+        {
+          "id": "filemong",
+          "rank": 5,
+          "total": 83.22,
+          "items": {
+            "perks": 45,
+            "web_rank": 13.01,
+            "web_trend": 25.21
+          }
+        },
+        {
+          "id": "filekuki",
+          "rank": 6,
+          "total": 78.94,
+          "items": {
+            "perks": 45,
+            "web_rank": 10.01,
+            "web_trend": 23.93
+          }
+        },
+        {
+          "id": "wedisk",
+          "rank": 7,
+          "total": 78.22,
+          "items": {
+            "perks": 35.29,
+            "web_rank": 17.51,
+            "web_trend": 25.42
+          }
+        },
+        {
+          "id": "filenori",
+          "rank": 8,
+          "total": 74.74,
+          "items": {
+            "perks": 35.29,
+            "web_rank": 14.51,
+            "web_trend": 24.94
+          }
+        },
+        {
+          "id": "geniefile",
+          "rank": 9,
+          "total": 72.72,
+          "items": {
+            "perks": 42.26,
+            "web_rank": 5.51,
+            "web_trend": 24.95
+          }
+        },
+        {
+          "id": "filejo",
+          "rank": 10,
+          "total": 69.34,
+          "items": {
+            "perks": 31.19,
+            "web_rank": 20.51,
+            "web_trend": 17.64
+          }
+        },
+        {
+          "id": "todisk",
+          "rank": 11,
+          "total": 66.82,
+          "items": {
+            "perks": 25.8,
+            "web_rank": 16.01,
+            "web_trend": 25.01
+          }
+        },
+        {
+          "id": "yesfile",
+          "rank": 12,
+          "total": 52.78,
+          "items": {
+            "perks": 16.58,
+            "web_rank": 11.51,
+            "web_trend": 24.69
+          }
+        },
+        {
+          "id": "filestar",
+          "rank": 13,
+          "total": 52.03,
+          "items": {
+            "perks": 23.25,
+            "web_rank": 4,
+            "web_trend": 24.78
+          }
+        },
+        {
+          "id": "filebogo",
+          "rank": 14,
+          "total": 47.75,
+          "items": {
+            "perks": 16.58,
+            "web_rank": 7.01,
+            "web_trend": 24.16
+          }
+        },
+        {
+          "id": "filemaru",
+          "rank": 15,
+          "total": 37.96,
+          "items": {
+            "perks": 4.5,
+            "web_rank": 8.51,
+            "web_trend": 24.95
+          }
+        },
+        {
+          "id": "ssadafile",
+          "rank": 16,
+          "total": 35.08,
+          "items": {
+            "perks": 29.57,
+            "web_rank": 2.51,
+            "web_trend": 3
+          }
+        }
+      ]
     }
   ]
 }
