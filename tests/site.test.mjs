@@ -19,10 +19,12 @@ before(() => {
   out.edge = edge.out;
   out.edgeInfo = edge;
   out.abs = buildReal({ SITE_URL: 'https://webhard-example.test' }, path.join(ROOT, '.out', 'test', 'abs'));
-  out.gh = buildReal({ SITE_URL: 'https://someone.github.io/some-repo', BASE_PATH: '/some-repo/' }, path.join(ROOT, '.out', 'test', 'gh'));
+  const gh = { SITE_URL: 'https://someone.github.io/some-repo', BASE_PATH: '/some-repo/', GA_ID: 'G-TEST12' };
+  out.gh = buildReal(gh, path.join(ROOT, '.out', 'test', 'gh'));
+  out.ga = buildReal({ SITE_URL: 'https://webhard-example.test', GA_ID: 'G-TEST12' }, path.join(ROOT, '.out', 'test', 'ga'));
 });
 
-const variants = () => [out.real, out.edge, out.abs, out.gh];
+const variants = () => [out.real, out.edge, out.abs, out.gh, out.ga];
 
 test('only public files are deployed', () => {
   for (const dir of variants()) {
@@ -193,4 +195,16 @@ test('initial boxes use distinct dark colours with 7:1 white text', () => {
       .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
       .reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
   for (const c of cols) assert.ok(1.05 / (lum(c) + 0.05) >= 7, `${c} contrast`);
+});
+
+test('analytics tag only on own-domain builds, right after the title, never on redirect pages', () => {
+  const tag = (dir, f) => /<\/title>\s*<script async src="(\.\.\/)*(\.\/)?a\/ga\.js\?v=\w+" data-id="G-TEST12" data-host="webhard-example\.test"><\/script>/.test(read(dir, f));
+  for (const f of text(out.ga).filter((x) => x.endsWith('.html') && !x.startsWith('go/') && x !== '404.html')) assert.ok(tag(out.ga, f), `tag missing in ${f}`);
+  for (const f of text(out.ga).filter((x) => x.startsWith('go/'))) assert.ok(!read(out.ga, f).includes('G-TEST'), `tag on ${f}`);
+  for (const dir of [out.real, out.abs, out.gh]) for (const f of text(dir).filter((x) => x.endsWith('.html'))) assert.ok(!/ga\.js|googletagmanager|G-TEST/.test(read(dir, f)), `${dir} ${f}`);
+  const home = read(out.ga, 'index.html');
+  assert.ok(/connect-src\s+https:\/\/\*\.google-analytics\.com/.test(home));
+  assert.ok(!/content_group|transport_type|GTM-/.test(home + read(out.ga, 'a/site.js') + read(out.ga, 'a/ga.js')));
+  for (const m of home.matchAll(/data-ga-place="([^"]+)"/g)) assert.match(m[1], /^(ranking_(all|reviews|rating|join)|detail|benefits)$/);
+  assert.ok(/data-ga-svc="[a-z0-9]+"\s+data-ga-place="ranking_all"\s+data-ga-rank="1"\s+data-ga-type="(affiliate|normal)"/.test(home));
 });

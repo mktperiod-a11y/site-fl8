@@ -72,12 +72,14 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          GA_ID: ${{ vars.GA_ID || 'G-RND7Z15ND2' }}
         run: node scripts/delta.mjs
       - name: 공개 정보 검사
         env:
           DENY_LIST: ${{ secrets.EMBER_RB8 }}
           LEAK_LIST: ${{ secrets.ANCHOR_J40 }}
           SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          GA_ID: ${{ vars.GA_ID || 'G-RND7Z15ND2' }}
         run: node scripts/birch-ledger.mjs --out _site
       - uses: actions/upload-pages-artifact@v3
         with:

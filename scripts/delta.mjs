@@ -15,6 +15,8 @@ const SITE_URL = (process.env.SITE_URL || PLACEHOLDER).replace(/\/+$/, '');
 const BASE_PATH = ('/' + (process.env.BASE_PATH || '/').replace(/^\/+|\/+$/g, '') + '/').replace('//', '/');
 const host = new URL(SITE_URL).hostname;
 const ABSOLUTE = SITE_URL !== PLACEHOLDER && !/\.github\.io$/i.test(host);
+// analytics: only in a build for the site's own domain, and only when the page runs on that host
+const GA_ID = ABSOLUTE && /^G-[A-Z0-9]{6,}$/.test(process.env.GA_ID || '') ? process.env.GA_ID : null;
 
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
 const site = read('site.json');
@@ -57,7 +59,7 @@ fs.writeFileSync(cssPath, fs.readFileSync(cssPath, 'utf8').replace(/\/\*[\s\S]*?
 const jsPath = path.join(A, 'site.js');
 fs.writeFileSync(jsPath, fs.readFileSync(jsPath, 'utf8').replace(/^\s*\/\/.*\n/gm, ''));
 const ver = (rel) => createHash('sha256').update(fs.readFileSync(path.join(A, rel))).digest('hex').slice(0, 10);
-const V = { css: ver('site.css'), js: ver('site.js'), mark: ver('brand/mark.svg') };
+const V = { css: ver('site.css'), js: ver('site.js'), ga: ver('ga.js'), mark: ver('brand/mark.svg') };
 const hasWide = (id) => fs.existsSync(path.join(A, 'v', `${id}-wide.webp`));
 function webpSize(file) {
   const b = fs.readFileSync(file);
@@ -77,12 +79,14 @@ const canonical = (p) => (ABSOLUTE ? `${SITE_URL}/${p}` : null);
 const pageUrl = (p, depth) => canonical(p) || (rel(depth) + p || './');
 const sha = (s) => `'sha256-${createHash('sha256').update(s).digest('base64')}'`;
 
-function csp(inlineScripts = [], inlineStyles = []) {
+function csp(inlineScripts = [], inlineStyles = [], ga = false) {
+  const gaSrc = ga ? ' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com' : '';
   return [
     "default-src 'none'",
-    `script-src 'self'${inlineScripts.map((s) => ' ' + sha(s)).join('')}`,
+    `script-src 'self'${ga ? ' https://www.googletagmanager.com' : ''}${inlineScripts.map((s) => ' ' + sha(s)).join('')}`,
     `style-src 'self'${inlineStyles.map((s) => ' ' + sha(s)).join('')}`,
-    "img-src 'self'",
+    `img-src 'self'${gaSrc}`,
+    ...(ga ? [`connect-src${gaSrc}`] : []),
     "font-src 'self'",
     "base-uri 'none'",
     "form-action 'none'",
@@ -99,9 +103,10 @@ function head({ title, desc, path: p, depth, robots = 'index,follow', ld = null,
     'head',
     h('meta', { charset: 'utf-8' }),
     h('meta', { name: 'viewport', content: 'width=device-width,initial-scale=1' }),
-    h('meta', { 'http-equiv': 'Content-Security-Policy', content: csp(scripts, styles) }),
+    h('meta', { 'http-equiv': 'Content-Security-Policy', content: csp(scripts, styles, !!GA_ID) }),
     h('meta', { name: 'referrer', content: 'strict-origin-when-cross-origin' }),
     h('title', title),
+    GA_ID ? h('script', { async: true, src: `${r}a/ga.js?v=${V.ga}`, 'data-id': GA_ID, 'data-host': host }) : null,
     h('meta', { name: 'description', content: desc }),
     h('meta', { name: 'robots', content: robots }),
     h('link', { rel: 'canonical', href: can }),
@@ -254,13 +259,15 @@ function move(e) {
   return null;
 }
 
-function goButton(v, r, cls = 'va-go') {
+// data-ga-* feed the go_service event in site.js (service = go/<id>/, place = screen area, rank only where shown)
+function goButton(v, r, place, rank = null, cls = 'va-go') {
   const href = goHref(v, r);
   if (!href) return h('span', { class: `${cls} va-go--off` }, '주소 확인 중');
-  return h('a', { class: cls, href, rel: rel_(v), 'aria-label': `${v.name} 사이트 확인` }, '사이트 확인');
+  const ga = { 'data-ga-svc': v.id, 'data-ga-place': place, 'data-ga-rank': rank, 'data-ga-type': v.affiliate ? 'affiliate' : 'normal' };
+  return h('a', { class: cls, href, rel: rel_(v), 'aria-label': `${v.name} 사이트 확인`, ...ga }, '사이트 확인');
 }
 
-function rankRow(e, r, alt = null) {
+function rankRow(e, r, alt = null, view = 'all') {
   const v = byId.get(e.id);
   if (alt) e = { ...e, rank: alt.rank, prev: null, isNew: false };
   const topRow = e.rank <= 3;
@@ -280,7 +287,7 @@ function rankRow(e, r, alt = null) {
           h('small', '점'),
           h('span', { class: 'va-sr' }, ` (${scaleMax}점 만점)`),
         ),
-    goButton(v, r),
+    goButton(v, r, `ranking_${view}`, e.rank),
   );
 }
 
@@ -408,7 +415,9 @@ function buildHome() {
       'section',
       { class: 'va-rankbox', 'aria-labelledby': 'list-title' },
       h('h2', { id: 'list-title', class: 'va-sr' }, `웹하드 순위 상위 ${top.length}곳`),
-      views.map((vw, i) => h('input', { class: 'va-fin', type: 'radio', name: 'view', id: `v-${i}`, checked: i === 0 })),
+      views.map((vw, i) =>
+        h('input', { class: 'va-fin', type: 'radio', name: 'view', id: `v-${i}`, checked: i === 0, 'data-ga-view': vw.key }),
+      ),
       h(
         'div',
         { class: 'va-ftabs', role: 'presentation' },
@@ -428,7 +437,7 @@ function buildHome() {
           h(
             'ol',
             { class: 'va-list', 'aria-label': vw.label },
-            vw.list.map(({ e, alt }) => rankRow(e, r, alt)),
+            vw.list.map(({ e, alt }) => rankRow(e, r, alt, vw.key)),
           ),
         ),
       ),
@@ -595,7 +604,7 @@ function buildVendor(v, idx) {
     ),
     hero,
     h('p', { class: 'va-vtext' }, vendorText(v, e, idx)),
-    h('p', { class: 'va-vgo' }, goButton(v, r, 'va-cta')),
+    h('p', { class: 'va-vgo' }, goButton(v, r, 'detail', e?.rank ?? null, 'va-cta')),
     h(
       'div',
       { class: 'va-grid2' },
@@ -779,7 +788,7 @@ function perkRow(v, r, highlight) {
           : h('span', { class: 'va-tag va-tag--none' }, EMPTY),
       ),
     ),
-    goButton(v, r),
+    goButton(v, r, 'benefits'),
   );
 }
 

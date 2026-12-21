@@ -32,6 +32,8 @@
 - `static/` 그대로 `_site/a/`로 복사(CSS·JS 주석은 빌드 때 제거)
 - `tests/` 규칙 테스트(`*.test.mjs`), 화면 검사(`view.mjs`), 극단 데이터 생성(`lib/fixtures.mjs`)
 - `.github/workflows/` `marble.yml` 검사, `flint.yml` 정기 갱신·배포, `sieve.yml` 혜택 문구 PR
+- GA4: 측정 ID는 저장소 변수 `GA_ID`(없으면 워크플로 기본값). 자체 도메인 빌드에서만 `static/ga.js`를 <title> 뒤에 넣고,
+  이벤트는 `static/site.js`(`go_service`, `ranking_tab`). `/go/`·404 페이지에는 넣지 않는다.
 
 ## 데이터 형식
 

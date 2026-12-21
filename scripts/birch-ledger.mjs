@@ -59,9 +59,13 @@ function scanText(where, text) {
     const l = lower(line);
     for (const d of deny) if (l.includes(lower(d))) note(`${where}:${i + 1}`, 'blocked string');
     for (const p of leak) if (l.includes(lower(p))) note(`${where}:${i + 1}`, 'blocked phrase');
-    for (const [name, re] of RULES) if (re.test(line)) note(`${where}:${i + 1}`, name);
+    for (const [name, re] of RULES) if (re.test(ownId(name, line))) note(`${where}:${i + 1}`, name);
   });
 }
+
+// the site's own GA4 measurement id is public by design (it ships in every page); any other id still fails
+const GA_OWN = /^G-[A-Z0-9]{6,}$/.test(process.env.GA_ID || '') ? process.env.GA_ID : null;
+const ownId = (name, line) => (name === 'analytics id' && GA_OWN ? line.split(GA_OWN).join('') : line);
 
 function scanImage(where, buf) {
   const has = (s) => buf.includes(Buffer.from(s));

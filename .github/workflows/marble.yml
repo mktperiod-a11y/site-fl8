@@ -51,6 +51,7 @@ jobs:
         env:
           DENY_LIST: ${{ secrets.EMBER_RB8 }}
           LEAK_LIST: ${{ secrets.ANCHOR_J40 }}
+          GA_ID: ${{ vars.GA_ID || 'G-RND7Z15ND2' }}
         run: |
           if [ "${{ inputs.full_history }}" = "true" ]; then
             node scripts/birch-ledger.mjs --out .out/test/real --all-history
