@@ -205,6 +205,8 @@ test('analytics tag only on own-domain builds, right after the title, never on r
   const home = read(out.ga, 'index.html');
   assert.ok(/connect-src\s+https:\/\/\*\.google-analytics\.com/.test(home));
   assert.ok(!/content_group|transport_type|GTM-/.test(home + read(out.ga, 'a/site.js') + read(out.ga, 'a/ga.js')));
-  for (const m of home.matchAll(/data-ga-place="([^"]+)"/g)) assert.match(m[1], /^(ranking_(all|reviews|rating|join)|detail|benefits)$/);
+  for (const m of home.matchAll(/data-ga-place="([^"]+)"/g)) assert.match(m[1], /^(ranking_(all|reviews|rating|join)|detail|benefits_(all|[a-z0-9-]+))$/);
+  assert.ok(/data-ga-place="benefits_all"/.test(read(out.ga, 'benefits/index.html')));
+  assert.ok(/data-ga-place="benefits_join-point"/.test(read(out.ga, 'benefits/join-point/index.html')));
   assert.ok(/data-ga-svc="[a-z0-9]+"\s+data-ga-place="ranking_all"\s+data-ga-rank="1"\s+data-ga-type="(affiliate|normal)"/.test(home));
 });

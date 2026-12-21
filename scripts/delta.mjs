@@ -771,7 +771,7 @@ function buildGuide() {
 }
 
 // ---------- perks pages ----------
-function perkRow(v, r, highlight) {
+function perkRow(v, r, highlight, place) {
   return h(
     'li',
     { class: 'va-prow', 'data-href': `${r}webhard/${v.id}/` },
@@ -788,7 +788,7 @@ function perkRow(v, r, highlight) {
           : h('span', { class: 'va-tag va-tag--none' }, EMPTY),
       ),
     ),
-    goButton(v, r, 'benefits'),
+    goButton(v, r, place),
   );
 }
 
@@ -816,7 +816,7 @@ function buildPerks() {
         g.slug ? `${g.label} 혜택이 있는 웹하드 ${g.list.length}곳이에요.` : '혜택 종류를 골라 해당하는 웹하드만 모아 볼 수 있어요.',
         perkChipsNav(r, g.slug),
       ),
-      h('ul', { class: 'va-plist' }, g.list.map((v) => perkRow(v, r, g.test))),
+      h('ul', { class: 'va-plist' }, g.list.map((v) => perkRow(v, r, g.test, `benefits_${g.slug || 'all'}`))),
       h('p', { class: 'va-note' }, `혜택은 각 서비스가 공개한 문구예요. 가입 전에 공식 사이트에서 조건을 확인하세요.`),
     ];
     write(
