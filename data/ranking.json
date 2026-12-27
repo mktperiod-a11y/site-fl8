@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "scale": 100,
   "criteria": [
     "perks",
@@ -12,18 +12,18 @@
       "rank": 1,
       "prev": 1,
       "isNew": false,
-      "total": 92.03,
+      "total": 91.79,
       "stars": 4.9,
       "items": {
         "perks": 39.57,
         "web_rank": 25,
-        "web_trend": 27.46
+        "web_trend": 27.22
       }
     },
     {
       "id": "filesun",
       "rank": 2,
-      "prev": 3,
+      "prev": 2,
       "isNew": false,
       "total": 91.06,
       "stars": 4.9,
@@ -36,14 +36,14 @@
     {
       "id": "kdisk",
       "rank": 3,
-      "prev": 2,
+      "prev": 3,
       "isNew": false,
-      "total": 90.81,
+      "total": 90.4,
       "stars": 4.9,
       "items": {
         "perks": 39.57,
         "web_rank": 23.49,
-        "web_trend": 27.75
+        "web_trend": 27.34
       }
     },
     {
@@ -51,12 +51,12 @@
       "rank": 4,
       "prev": 4,
       "isNew": false,
-      "total": 88.67,
+      "total": 88.42,
       "stars": 4.8,
       "items": {
         "perks": 43.44,
-        "web_rank": 17.55,
-        "web_trend": 27.68
+        "web_rank": 17.52,
+        "web_trend": 27.46
       }
     },
     {
@@ -64,12 +64,12 @@
       "rank": 5,
       "prev": 5,
       "isNew": false,
-      "total": 85.35,
+      "total": 85.12,
       "stars": 4.8,
       "items": {
         "perks": 45,
         "web_rank": 13.01,
-        "web_trend": 27.34
+        "web_trend": 27.11
       }
     },
     {
@@ -77,12 +77,12 @@
       "rank": 6,
       "prev": 6,
       "isNew": false,
-      "total": 83.95,
+      "total": 84.12,
       "stars": 4.8,
       "items": {
         "perks": 35.29,
-        "web_rank": 18.95,
-        "web_trend": 29.71
+        "web_rank": 18.97,
+        "web_trend": 29.86
       }
     },
     {
@@ -90,12 +90,12 @@
       "rank": 7,
       "prev": 7,
       "isNew": false,
-      "total": 80.25,
+      "total": 80.23,
       "stars": 4.7,
       "items": {
         "perks": 45,
         "web_rank": 10,
-        "web_trend": 25.25
+        "web_trend": 25.23
       }
     },
     {
@@ -103,12 +103,12 @@
       "rank": 8,
       "prev": 8,
       "isNew": false,
-      "total": 76.82,
-      "stars": 4.7,
+      "total": 76.6,
+      "stars": 4.6,
       "items": {
         "perks": 35.29,
         "web_rank": 14.51,
-        "web_trend": 27.02
+        "web_trend": 26.8
       }
     },
     {
@@ -116,38 +116,38 @@
       "rank": 9,
       "prev": 9,
       "isNew": false,
-      "total": 74.64,
+      "total": 74.55,
       "stars": 4.6,
       "items": {
         "perks": 42.26,
         "web_rank": 5.51,
-        "web_trend": 26.87
+        "web_trend": 26.78
       }
     },
     {
       "id": "todisk",
       "rank": 10,
-      "prev": null,
-      "isNew": true,
-      "total": 69.12,
+      "prev": 10,
+      "isNew": false,
+      "total": 68.9,
       "stars": 4.5,
       "items": {
         "perks": 25.8,
         "web_rank": 16.01,
-        "web_trend": 27.31
+        "web_trend": 27.09
       }
     },
     {
       "id": "filejo",
       "rank": 11,
-      "prev": 10,
+      "prev": null,
       "isNew": false,
-      "total": 68.89,
+      "total": 68.5,
       "stars": 4.5,
       "items": {
         "perks": 31.19,
         "web_rank": 20.51,
-        "web_trend": 17.19
+        "web_trend": 16.8
       }
     },
     {
@@ -155,12 +155,12 @@
       "rank": 12,
       "prev": null,
       "isNew": false,
-      "total": 54.41,
+      "total": 54.47,
       "stars": 4.3,
       "items": {
         "perks": 16.58,
         "web_rank": 11.51,
-        "web_trend": 26.32
+        "web_trend": 26.38
       }
     },
     {
@@ -168,12 +168,12 @@
       "rank": 13,
       "prev": null,
       "isNew": false,
-      "total": 54.09,
+      "total": 53.93,
       "stars": 4.3,
       "items": {
         "perks": 23.25,
         "web_rank": 4,
-        "web_trend": 26.84
+        "web_trend": 26.68
       }
     },
     {
@@ -181,12 +181,12 @@
       "rank": 14,
       "prev": null,
       "isNew": false,
-      "total": 50.39,
+      "total": 50.46,
       "stars": 4.3,
       "items": {
         "perks": 16.58,
         "web_rank": 7.01,
-        "web_trend": 26.8
+        "web_trend": 26.87
       }
     },
     {
@@ -194,12 +194,12 @@
       "rank": 15,
       "prev": null,
       "isNew": false,
-      "total": 39.79,
+      "total": 39.72,
       "stars": 4.1,
       "items": {
         "perks": 4.5,
         "web_rank": 8.5,
-        "web_trend": 26.79
+        "web_trend": 26.72
       }
     },
     {
